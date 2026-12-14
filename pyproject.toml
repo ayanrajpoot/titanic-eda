@@ -1,0 +1,18 @@
+[project]
+name = "p0-project"
+version = "0.1.0"
+description = "EDA of the Titanic passenger data"
+readme = "README.md"
+authors = [
+    { name = "ayan ali", email = "ayanrjpoot@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "pandas>=3.1.2",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+]
